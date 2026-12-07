@@ -1,0 +1,20 @@
+# Ambiente virtual
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Testes e cache
+.pytest_cache/
+
+# Banco de dados local (etapas futuras)
+*.db
+*.sqlite3
+
+# Editor
+.vscode/
+.idea/

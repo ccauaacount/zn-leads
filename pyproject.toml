@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zn-leads"
+dynamic = ["version"]
+description = "Ferramenta de terminal para a ZN Agency organizar leads de prospecção."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+# Dependências de desenvolvimento (testes entram nas próximas etapas).
+dev = ["pytest>=8"]
+
+# Cria o executável zn-leads, que chama a função main() de cli.py.
+[project.scripts]
+zn-leads = "zn_leads.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "zn_leads.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
